@@ -1,0 +1,14 @@
+{
+  "name": "Astra AI",
+  "short_name": "Astra",
+  "description": "Astra AI — private local intelligence with the Astra 1 model.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#060a12",
+  "theme_color": "#060a12",
+  "icons": [
+    { "src": "logo.png", "sizes": "1600x1600", "type": "image/png", "purpose": "any" },
+    { "src": "logo.png", "sizes": "1600x1600", "type": "image/png", "purpose": "maskable" }
+  ]
+}

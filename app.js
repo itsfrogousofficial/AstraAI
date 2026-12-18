@@ -18,6 +18,10 @@ const resultText = document.getElementById('resultText');
 
 document.getElementById('downloadBtn').href = DOWNLOAD_URL;
 
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
+
 function showError(message) {
   errorBox.textContent = message;
 }
