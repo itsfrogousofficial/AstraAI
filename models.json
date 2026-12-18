@@ -1,0 +1,32 @@
+{
+  "catalogue_version": 1,
+  "updated": "2026-12-18",
+  "models": [
+    {
+      "id": "astra-model-002",
+      "name": "Astra Model 002",
+      "version": "2.0.0",
+      "folder": "Astra-Model-002",
+      "description": "Our second local language model: a 6-layer decoder-only Transformer with a byte-level BPE tokenizer, 128-token context and about 2.84M parameters. Experimental and undertrained.",
+      "capabilities": ["Next-token prediction", "Local text generation (experimental)"],
+      "hardware": "Windows 10/11 x64, 4 GB RAM minimum; CPU is enough, CUDA is used when available",
+      "size": 31217512,
+      "sha256": "f2c7d69bc8850a945c6cf021ee0207f63d3c1e6eb4ab7efa9aaae39e1db1d073",
+      "download_url": "https://github.com/itsfrogousofficial/AstraAI/releases/download/v2.0.0/Astra-Model-002.zip",
+      "release_url": "https://github.com/itsfrogousofficial/AstraAI/releases/tag/v2.0.0"
+    },
+    {
+      "id": "astra-model-001",
+      "name": "Astra Model 001",
+      "version": "1.0.0",
+      "folder": "Astra-Model-001",
+      "description": "Our first experimental model: a 2-layer decoder-only Transformer with a character tokenizer, 32-token context and 105K parameters.",
+      "capabilities": ["Next-token prediction", "Local text generation (experimental)"],
+      "hardware": "Windows 10/11 x64; runs on any CPU",
+      "size": 1179540,
+      "sha256": "8f51f5f6a914c242efa52e5306f032c60b03fe4878e10fab47814c34fb8d39bb",
+      "download_url": "https://github.com/itsfrogousofficial/AstraAI/releases/download/v2.0.0/Astra-Model-001.zip",
+      "release_url": "https://github.com/itsfrogousofficial/AstraAI/releases/tag/v2.0.0"
+    }
+  ]
+}

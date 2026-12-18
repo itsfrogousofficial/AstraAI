@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AstraAI Models</title>
+  <meta name="description" content="Download AstraAI models for local AI on your own computer.">
+  <link rel="icon" href="logo.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#060a12">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-dots" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="index.html">
+      <img src="logo.png" alt="" class="brand-logo">
+      <span>AstraAI</span>
+      <span class="brand-beta">BETA</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html#download">Download</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#account">Create account</a>
+      <a href="models.html" class="active">Models</a>
+    </nav>
+    <a class="nav-cta" href="index.html#download">Get AstraAI <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="models-main">
+    <section class="models-hero">
+      <span class="eyebrow"><span class="pulse"></span> MODEL CATALOGUE</span>
+      <h1>Astra models,<br><span>downloaded when you choose.</span></h1>
+      <p class="lead">Models are separate from the app installer. Download a package here or from inside AstraAI, and it is installed into your local Models folder.</p>
+      <p class="micro">No cloud inference · the model runs on your computer</p>
+    </section>
+
+    <section class="models-section">
+      <div id="modelCards" class="model-cards">
+        <p class="muted">Loading models…</p>
+      </div>
+      <noscript><p class="muted">Enable JavaScript to load the model catalogue, or get packages from the GitHub releases page.</p></noscript>
+
+      <div class="model-help">
+        <h2>Installing a model manually</h2>
+        <ol>
+          <li>Download the model package (<code>.zip</code>) from this page.</li>
+          <li>Open AstraAI → Models → <em>Import package…</em> and choose the file, or unzip it into <code>C:\ProgramData\AstraAI\Models\</code>.</li>
+          <li>AstraAI validates the manifest and checksums, then the model appears in Models and Settings.</li>
+        </ol>
+        <p class="muted">Models are data files. AstraAI never executes them as programs.</p>
+      </div>
+
+      <div class="models-footer-actions">
+        <a class="btn btn-secondary" href="https://github.com/itsfrogousofficial/AstraAI/releases" target="_blank" rel="noopener">Official GitHub releases <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-primary" href="index.html#download">Download AstraAI for Windows <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand"><img src="logo.png" alt="" class="brand-logo"><span>AstraAI</span></div>
+    <p>Local-first software. No cloud inference. No external AI APIs.</p>
+    <div class="footer-links"><a href="index.html">Home</a><a href="models.html">Models</a><a href="https://github.com/itsfrogousofficial" target="_blank" rel="noopener">GitHub</a></div>
+  </footer>
+
+  <script src="models.js"></script>
+</body>
+</html>

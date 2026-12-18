@@ -167,6 +167,32 @@ h1 span { color: #9bbcff; }
 .result p { color: var(--muted); font-size: 13px; }
 .result .btn { margin-top: 8px; }
 
+/* Models page */
+.nav-links a.active { color: var(--text); }
+.models-main { padding-top: 74px; }
+.models-hero { text-align: center; padding: 90px clamp(20px, 5vw, 72px) 30px; }
+.models-hero h1 { font-size: clamp(36px, 5.4vw, 68px); margin: 22px 0 16px; }
+.models-hero h1 span { color: #9bbcff; }
+.models-hero .lead { margin: 0 auto 10px; }
+.models-section { width: min(100%, 1080px); margin: 0 auto; padding: 30px clamp(20px, 4vw, 40px) 90px; }
+.model-cards { display: grid; gap: 16px; }
+.model-card {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 26px 28px; display: flex; flex-direction: column; gap: 10px;
+}
+.model-card-head { display: flex; align-items: center; gap: 12px; }
+.model-card-head h2 { margin: 0; font-size: 20px; letter-spacing: -0.01em; }
+.model-card p { margin: 0; font-size: 14px; }
+.model-meta { display: grid; grid-template-columns: 130px 1fr; gap: 4px 14px; margin: 6px 0; font-size: 12px; }
+.model-meta dt { color: #7188a8; }
+.model-meta dd { margin: 0; color: var(--muted); word-break: break-word; }
+.model-card-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+.model-help { margin-top: 44px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px; }
+.model-help h2 { font-size: 18px; margin: 0 0 10px; }
+.model-help ol { color: var(--muted); font-size: 14px; padding-left: 20px; display: grid; gap: 6px; }
+.model-help code { background: var(--panel-2); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; font-size: 12px; }
+.models-footer-actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 40px; }
+
 footer {
   border-top: 1px solid var(--line); padding: 34px clamp(20px, 5vw, 72px);
   display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
