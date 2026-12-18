@@ -3,6 +3,19 @@
   "updated": "2026-12-18",
   "models": [
     {
+      "id": "astra-model-003",
+      "name": "Astra 3",
+      "version": "3.0.0",
+      "folder": "Astra-Model-003",
+      "description": "Our largest local model so far: an 8-layer decoder-only Transformer with a byte-level BPE tokenizer, 256-token context and about 6.6M parameters. Trained on the local licensed corpus with the verified pipeline. Experimental and undertrained.",
+      "capabilities": ["Next-token prediction", "Local text generation (experimental)", "Longer 256-token context"],
+      "hardware": "Windows 10/11 x64, 8 GB RAM recommended; CPU is enough, CUDA is used when available",
+      "size": 72075249,
+      "sha256": "56e75890ed3067c13abf37f4c5cd2d0aaa5d47f40ab86cef83dfe41781ea68bb",
+      "download_url": "https://github.com/itsfrogousofficial/AstraAI/releases/download/v2.0.0/Astra-Model-003.zip",
+      "release_url": "https://github.com/itsfrogousofficial/AstraAI/releases/tag/v2.0.0"
+    },
+    {
       "id": "astra-model-002",
       "name": "Astra Model 002",
       "version": "2.0.0",
