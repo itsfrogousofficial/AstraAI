@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Astra AI — Private intelligence on your machine</title>
+  <meta name="description" content="Astra AI runs a real local language model, Astra 1, entirely on your Windows computer. No cloud, no tracking, no external AI APIs.">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-dots" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top">
+      <img src="logo.png" alt="" class="brand-logo">
+      <span>Astra AI</span>
+      <span class="brand-beta">BETA</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#download">Download</a>
+      <a href="#how">How it works</a>
+      <a href="#account">Create account</a>
+    </nav>
+    <a class="nav-cta" href="#download">Get Astra 1 <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow glow-left" aria-hidden="true"></div>
+      <div class="hero-glow glow-right" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <span class="eyebrow"><span class="pulse"></span> ASTRA 1 · LOCAL LANGUAGE MODEL</span>
+        <h1>Intelligence that<br><span>stays with you.</span></h1>
+        <p class="lead">A real language model that runs on your own computer. No cloud APIs, no accounts in the cloud, no conversations sent anywhere.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">Download for Windows <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-secondary" href="#account">Create your account</a>
+        </div>
+        <p class="micro">Windows 11 · 64-bit · Astra 1 · Free to try</p>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <img src="logo.png" alt="" class="hero-logo">
+        </div>
+      </div>
+    </section>
+
+    <section class="strip" aria-label="Highlights">
+      <div><strong>100% local</strong><span>Inference, memory and conversations never leave your PC.</span></div>
+      <div><strong>Real model</strong><span>Astra 1 is trained from random weights — not a renamed chatbot.</span></div>
+      <div><strong>Argon2id accounts</strong><span>Password hashes are generated in your browser and stored only locally.</span></div>
+    </section>
+
+    <section id="download" class="section download-section">
+      <div class="section-head">
+        <span class="kicker">GET STARTED</span>
+        <h2>Install Astra AI</h2>
+        <p>One installer. Everything included — Python runtime, Astra 1 checkpoint, tokenizer and the app itself.</p>
+      </div>
+      <div class="download-card">
+        <div class="download-icon" aria-hidden="true">⊞</div>
+        <div class="download-copy">
+          <h3>Astra AI for Windows</h3>
+          <p>Version 1.0 · x64 · includes local model and runtime</p>
+        </div>
+        <a id="downloadBtn" class="btn btn-primary" href="#" download>Download installer <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="fineprint">Accounts are created on this site and saved to a file you download. Astra AI stores them on your computer — Vercel stores nothing.</p>
+    </section>
+
+    <section id="how" class="section steps-section">
+      <div class="section-head">
+        <span class="kicker">THREE STEPS</span>
+        <h2>From download to local AI</h2>
+      </div>
+      <div class="steps">
+        <article><span class="step-num">01</span><h3>Create your account</h3><p>Use the form below. Your password is hashed with Argon2id right in your browser and packed into a small account file. Nothing is uploaded.</p></article>
+        <article><span class="step-num">02</span><h3>Install &amp; open Astra AI</h3><p>Run the Windows installer. The app starts its own local service automatically — no Python or Node.js installation needed.</p></article>
+        <article><span class="step-num">03</span><h3>Log in locally</h3><p>Choose Log in, import the account file from this site, then enter your password. Conversations are saved in a local SQLite database.</p></article>
+      </div>
+    </section>
+
+    <section id="account" class="section account-section">
+      <div class="account-copy">
+        <span class="kicker">LOCAL ACCOUNT</span>
+        <h2>Create your account,<br>keep it on your machine.</h2>
+        <p>This page makes an <strong>account file</strong> in your browser. Astra AI reads that file on first login and stores the account in its local database.</p>
+        <ul class="checks">
+          <li>Password never sent to this website</li>
+          <li>Argon2id hashing with a random salt</li>
+          <li>No email lists, no analytics, no tracking</li>
+        </ul>
+      </div>
+
+      <div class="auth-card">
+        <div class="auth-card-head">
+          <img src="logo.png" alt="" class="auth-logo">
+          <div><h3>Create account file</h3><p>Saved to your downloads folder</p></div>
+        </div>
+        <form id="accountForm" novalidate>
+          <label>Email address<input id="email" type="email" autocomplete="username" placeholder="you@example.com" required></label>
+          <label>Password<input id="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required minlength="8"></label>
+          <label>Confirm password<input id="confirm" type="password" autocomplete="new-password" placeholder="Repeat your password" required minlength="8"></label>
+          <p id="formError" class="form-error" role="alert"></p>
+          <button id="createBtn" class="btn btn-primary full" type="submit">Generate account file</button>
+        </form>
+        <div id="accountResult" class="result hidden">
+          <div class="result-ok">✓ Account file ready</div>
+          <p id="resultText">Download it, then open Astra AI → Log in → Import account file.</p>
+          <a id="downloadAccount" class="btn btn-secondary full" href="#" download="astra-account.astraaccount">Download account file</a>
+          <p class="tiny">This file contains your email and Argon2id hash. Keep it private. It is not uploaded anywhere.</p>
+        </div>
+        <p class="tiny muted">Astra AI accounts are local to one computer. The same account will not work on another machine.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand"><img src="logo.png" alt="" class="brand-logo"><span>Astra AI</span></div>
+    <p>Local-first software. No cloud inference. No external AI APIs.</p>
+    <div class="footer-links"><a href="#download">Download</a><a href="#account">Account</a><a href="https://github.com/itsfrogousofficial" target="_blank" rel="noopener">GitHub</a></div>
+  </footer>
+
+  <script src="argon2.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
