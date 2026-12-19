@@ -1,8 +1,8 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "published": "2026-12-19",
-  "url": "https://github.com/itsfrogousofficial/AstraAI/releases/download/v2.2.0/AstraAI-Setup-2.2.0.exe",
-  "sha256": "13649e136c509ae2cd0fbe428e1c9da94a366d76ab87ca8d928fe71073707bfe",
-  "size": 296643621,
-  "notes": "Astra 4 support (RoPE, RMSNorm, SwiGLU), automatic web research, automatic generation settings, and an isolated development profile."
+  "url": "https://github.com/itsfrogousofficial/AstraAI/releases/download/v2.3.0/AstraAI-Setup-2.3.0.exe",
+  "sha256": "ee692d8c2ba2c210177aa56f1d6069be54e6310ed5c6a79331957d03ed57e2fc",
+  "size": 296594008,
+  "notes": "Astra 4.0 Ultra engine identity, real coding and reasoning specialists, and the reasoning output fix."
 }
