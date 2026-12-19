@@ -3,6 +3,19 @@
   "updated": "2026-12-18",
   "models": [
     {
+      "id": "astra-model-004",
+      "name": "Astra 4",
+      "version": "4.0.0",
+      "folder": "Astra-Model-004",
+      "description": "Our most coherent local model: an 8-layer Transformer using RoPE, RMSNorm and SwiGLU with a 1024-token BPE tokenizer and 256-token context (about 6.6M parameters), trained on TinyStories. It writes simple English stories; it is not a chat assistant.",
+      "capabilities": ["Short English story generation", "Next-token prediction (experimental)"],
+      "hardware": "Windows 10/11 x64, 8 GB RAM recommended; CPU is enough, CUDA is used when available",
+      "size": 72389028,
+      "sha256": "a502a8ed5bd761458bde3774e4433610f9f03d8c584ce5042e3a82d5d40d1b89",
+      "download_url": "https://github.com/itsfrogousofficial/AstraAI/releases/download/v2.1.0/Astra-Model-004.zip",
+      "release_url": "https://github.com/itsfrogousofficial/AstraAI/releases/tag/v2.1.0"
+    },
+    {
       "id": "astra-model-003",
       "name": "Astra 3",
       "version": "3.0.0",
