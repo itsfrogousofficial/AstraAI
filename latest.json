@@ -1,8 +1,8 @@
 {
-  "version": "2.3.0",
-  "published": "2026-12-19",
-  "url": "https://github.com/itsfrogousofficial/AstraAI/releases/download/v2.3.0/AstraAI-Setup-2.3.0.exe",
-  "sha256": "ee692d8c2ba2c210177aa56f1d6069be54e6310ed5c6a79331957d03ed57e2fc",
-  "size": 296594008,
-  "notes": "Astra 4.0 Ultra engine identity, real coding and reasoning specialists, and the reasoning output fix."
+  "version": "4.0.0",
+  "published": "2026-12-29",
+  "url": "https://github.com/itsfrogousofficial/AstraAI/releases/download/v4.0.0/AstraAI-Setup-4.0.0.exe",
+  "sha256": "f18dc565165f8f16e23c468740cdcc52798c19e5aa7831c8b51330e6e4182d6f",
+  "size": 390251609,
+  "notes": "AstraAI 4.0.0 Customize: collapsible boxed settings, iOS 26 Liquid Glass theme, roundedness/density/bubble/motion customization, local sound effects, and a themed startup card showing version 4.0.0 Customize."
 }
