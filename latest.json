@@ -1,8 +1,8 @@
 {
-  "version": "4.0.0",
-  "published": "2026-12-29",
-  "url": "https://github.com/itsfrogousofficial/AstraAI/releases/download/v4.0.0/AstraAI-Setup-4.0.0.exe",
-  "sha256": "f18dc565165f8f16e23c468740cdcc52798c19e5aa7831c8b51330e6e4182d6f",
-  "size": 390251609,
-  "notes": "AstraAI 4.0.0 Customize: collapsible boxed settings, iOS 26 Liquid Glass theme, roundedness/density/bubble/motion customization, local sound effects, and a themed startup card showing version 4.0.0 Customize."
+  "version": "4.26.27",
+  "published": "2026-12-30",
+  "url": "https://github.com/itsfrogousofficial/AstraAI/releases/download/v4.26.27/AstraAI-Setup-4.26.27.exe",
+  "sha256": "308cd68d0fab2b9baebf4f662eb839b807fff3ad708bf4ad0c6d9d9c5f107f3d",
+  "size": 390269122,
+  "notes": "AstraAI 4.26.27 New Years: unified Astra 5 model (text + images), Rockstar-style boot card, remade Liquid Glass excluding top bar and sidebar, optional fireworks theme, code copy/paste + HTML preview, file uploads, regeneration, folders, pins, temporary chats, bulk delete, exports, shortcuts and Ctrl+K command palette."
 }
