@@ -6,7 +6,7 @@
  * the result is a downloadable account file that the desktop app imports.
  */
 
-const DOWNLOAD_URL = 'https://github.com/itsfrogousofficial/AstraAI/releases/download/v4.26.27/AstraAI-Setup-4.26.27.exe';
+const DOWNLOAD_URL = 'https://github.com/itsfrogousofficial/AstraAI/releases/download/v4.26.27.1/AstraAI-Setup-4.26.27.1.exe';
 
 const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const form = document.getElementById('accountForm');

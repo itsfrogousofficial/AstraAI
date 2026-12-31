@@ -1,8 +1,8 @@
 {
-  "version": "4.26.27",
-  "published": "2026-12-30",
-  "url": "https://github.com/itsfrogousofficial/AstraAI/releases/download/v4.26.27/AstraAI-Setup-4.26.27.exe",
-  "sha256": "308cd68d0fab2b9baebf4f662eb839b807fff3ad708bf4ad0c6d9d9c5f107f3d",
-  "size": 390269122,
-  "notes": "AstraAI 4.26.27 New Years: unified Astra 5 model (text + images), Rockstar-style boot card, remade Liquid Glass excluding top bar and sidebar, optional fireworks theme, code copy/paste + HTML preview, file uploads, regeneration, folders, pins, temporary chats, bulk delete, exports, shortcuts and Ctrl+K command palette."
+  "version": "4.26.27.1",
+  "published": "2026-12-31",
+  "url": "https://github.com/itsfrogousofficial/AstraAI/releases/download/v4.26.27.1/AstraAI-Setup-4.26.27.1.exe",
+  "sha256": "5b61ae2dac369930c36a490b9ce23771bcda23d40b53bb0d8b5a09e306a866b2",
+  "size": 390270500,
+  "notes": "AstraAI 4.26.27.1 New Years _updated_: floating transparent Rockstar-style startup card with stacked logo, 'Starting Up Your AI', version 4.26.27.1 and New Years _updated_; Zen mode right-edge hover reveal, always-visible Settings gear, Ctrl+B toggle; polished Liquid Glass; unified Astra 5, code copy/paste + HTML preview, file uploads, regeneration, folders, pins, temporary chats, bulk delete and exports."
 }
