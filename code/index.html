@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connect a device · AstraAI 5.0.0</title>
+  <link rel="icon" href="../logo.png">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .code-wrap { max-width: 520px; margin: 90px auto 60px; padding: 32px; background: var(--card, #101827); border: 1px solid var(--line, #25314a); border-radius: 18px; }
+    .code-wrap h1 { font-size: 28px; margin: 0 0 10px; }
+    .code-wrap p { color: var(--muted, #8ea2c0); font-size: 14px; }
+    .code-wrap label { display: block; font-size: 12px; color: var(--muted, #8ea2c0); margin: 18px 0 6px; }
+    .code-wrap input { width: 100%; font: inherit; font-size: 15px; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--line, #25314a); background: #0c1422; color: #eef3fb; }
+    .code-wrap button { margin-top: 20px; width: 100%; padding: 12px; font: inherit; font-weight: 650; border: none; border-radius: 10px; background: #4d8dff; color: #061126; cursor: pointer; }
+    .code-wrap .hint { margin-top: 16px; font-size: 12px; word-break: break-all; }
+    .code-wrap .note { font-size: 12px; margin-top: 14px; }
+    .code-wrap a { color: #4d8dff; }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="../index.html"><img src="../logo.png" alt="" class="brand-logo"><span>Astra AI</span></a>
+    <nav class="nav-links"><a href="../index.html">Home</a><a href="../index.html#download">Download</a></nav>
+  </header>
+  <main class="code-wrap">
+    <span class="eyebrow">ASTRAAI 5.0.0 · SNEAK PEEK</span>
+    <h1>Connect your device</h1>
+    <p>Enter the 8-character pairing code shown in <strong>AstraAI → Device Connect</strong> on your PC. Your phone and PC must be on the same Wi-Fi. Nothing is uploaded — Astra 5.1 runs on your PC.</p>
+    <form id="codeForm">
+      <label for="pairCode">Pairing code</label>
+      <input id="pairCode" type="text" maxlength="8" placeholder="ABCDEFGH" autocomplete="off" autocapitalize="characters" required>
+      <label for="pcAddress">PC home-network address (shown on your PC)</label>
+      <input id="pcAddress" type="text" placeholder="192.168.1.134:18766">
+      <button type="submit">Open AstraAI on this device ↗</button>
+    </form>
+    <p id="hint" class="hint"></p>
+    <p class="note">Need the code? Open <strong>Device Connect</strong> in the AstraAI desktop app and press <strong>Generate pairing code</strong>, then scan the QR code with your phone for the easiest setup.</p>
+    <p class="note"><a href="../index.html">← Back to Astra AI</a></p>
+  </main>
+  <script src="code.js"></script>
+</body>
+</html>
